@@ -1,0 +1,35 @@
+﻿@{
+    ViewData["Title"] = "Vehicle Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-4">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-dark text-white">
+
+            <h3>Vehicle Details</h3>
+
+        </div>
+
+        <div class="card-body">
+
+            <p><b>Owner:</b> Ayush Jani</p>
+            <p><b>Vehicle:</b> Honda City</p>
+            <p><b>Number:</b> GJ01AB1234</p>
+            <p><b>Type:</b> Car</p>
+            <p><b>Status:</b> Active</p>
+
+            <hr>
+
+            <p><b>Description:</b> Regular service vehicle, good condition</p>
+
+            <a asp-action="Edit" class="btn btn-primary">Edit</a>
+            <a asp-action="Index" class="btn btn-secondary">Back</a>
+
+        </div>
+
+    </div>
+
+</div>

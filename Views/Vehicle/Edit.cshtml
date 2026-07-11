@@ -1,0 +1,61 @@
+﻿@{
+    ViewData["Title"] = "Edit Vehicle";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-4">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-warning">
+
+            <h3>Edit Vehicle</h3>
+
+        </div>
+
+        <div class="card-body">
+
+            <form>
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-3">
+                        <label>Owner Name</label>
+                        <input type="text" class="form-control" value="Ayush Jani">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label>Vehicle Name</label>
+                        <input type="text" class="form-control" value="Honda City">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label>Vehicle Number</label>
+                        <input type="text" class="form-control" value="GJ01AB1234">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label>Type</label>
+                        <select class="form-select">
+                            <option selected>Car</option>
+                            <option>Bike</option>
+                            <option>Truck</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-12 mb-3">
+                        <label>Description</label>
+                        <textarea class="form-control">Good condition vehicle</textarea>
+                    </div>
+
+                </div>
+
+                <button class="btn btn-primary">Update</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>

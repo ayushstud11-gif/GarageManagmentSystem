@@ -1,0 +1,273 @@
+﻿@{
+    ViewData["Title"] = "Generate Bill";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-4">
+
+    <div class="card shadow-lg border-0 rounded-4">
+
+        <div class="card-header bg-warning">
+
+            <h3 class="fw-bold mb-0">
+
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+
+                Generate Customer Bill
+
+            </h3>
+
+        </div>
+
+        <div class="card-body">
+
+            <form>
+
+                <div class="row">
+
+                    <!-- Customer -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="fw-bold">Customer Name</label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Enter Customer Name">
+
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="fw-bold">Mobile Number</label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="9876543210">
+
+                    </div>
+
+                    <!-- Vehicle -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="fw-bold">Vehicle Number</label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="GJ01AB1234">
+
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="fw-bold">Vehicle Model</label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Honda City">
+
+                    </div>
+
+                    <!-- Appointment -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="fw-bold">Appointment No</label>
+
+                        <input type="text"
+                               class="form-control"
+                               value="APT-1001">
+
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="fw-bold">Mechanic</label>
+
+                        <select class="form-select">
+
+                            <option>Select Mechanic</option>
+
+                            <option>Rajesh Patel</option>
+
+                            <option>Mahesh Solanki</option>
+
+                            <option>Amit Parmar</option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Service -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="fw-bold">Service Type</label>
+
+                        <select class="form-select">
+
+                            <option>General Service</option>
+
+                            <option>Oil Change</option>
+
+                            <option>Brake Repair</option>
+
+                            <option>Engine Repair</option>
+
+                            <option>AC Service</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="fw-bold">Service Charge</label>
+
+                        <input type="number"
+                               class="form-control"
+                               placeholder="0">
+
+                    </div>
+
+                    <!-- Parts -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="fw-bold">Spare Parts Cost</label>
+
+                        <input type="number"
+                               class="form-control"
+                               placeholder="0">
+
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="fw-bold">Labour Charge</label>
+
+                        <input type="number"
+                               class="form-control"
+                               placeholder="0">
+
+                    </div>
+
+                    <!-- GST -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="fw-bold">GST (%)</label>
+
+                        <input type="number"
+                               class="form-control"
+                               value="18">
+
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="fw-bold">Discount (₹)</label>
+
+                        <input type="number"
+                               class="form-control"
+                               value="0">
+
+                    </div>
+
+                    <!-- Total -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="fw-bold">Grand Total</label>
+
+                        <input type="number"
+                               class="form-control bg-light"
+                               value="0"
+                               readonly>
+
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="fw-bold">Payment Method</label>
+
+                        <select class="form-select">
+
+                            <option>Cash</option>
+
+                            <option>UPI</option>
+
+                            <option>Card</option>
+
+                            <option>Net Banking</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="fw-bold">Payment Status</label>
+
+                        <select class="form-select">
+
+                            <option>Pending</option>
+
+                            <option>Paid</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="fw-bold">Bill Date</label>
+
+                        <input type="date"
+                               class="form-control">
+
+                    </div>
+
+                    <div class="col-12">
+
+                        <label class="fw-bold">Remarks</label>
+
+                        <textarea class="form-control"
+                                  rows="4"
+                                  placeholder="Enter Remarks"></textarea>
+
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <div class="text-center mt-4">
+
+                    <button class="btn btn-warning btn-lg">
+
+                        <i class="fa-solid fa-file-circle-plus"></i>
+
+                        Generate Bill
+
+                    </button>
+
+                    <a asp-action="Index"
+                       class="btn btn-secondary btn-lg ms-2">
+
+                        <i class="fa-solid fa-arrow-left"></i>
+
+                        Back
+
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>

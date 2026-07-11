@@ -1,0 +1,250 @@
+﻿@{
+    ViewData["Title"] = "Appointments";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container-fluid py-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+
+        <div>
+            <h2 class="fw-bold">
+                <i class="fa-solid fa-calendar-check text-warning"></i>
+                Appointment Management
+            </h2>
+            <p class="text-muted">
+                Manage all customer appointments
+            </p>
+        </div>
+
+        <a asp-controller="Appointment"
+           asp-action="BookAppointment"
+           class="btn btn-warning btn-lg">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Book Appointment
+
+        </a>
+
+    </div>
+
+    <div class="card shadow border-0">
+
+        <div class="card-body">
+
+            <div class="row mb-4">
+
+                <div class="col-md-4">
+
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Search Customer...">
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <select class="form-select">
+
+                        <option>All Status</option>
+                        <option>Pending</option>
+                        <option>Confirmed</option>
+                        <option>Completed</option>
+                        <option>Cancelled</option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <input type="date"
+                           class="form-control">
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <button class="btn btn-dark w-100">
+
+                        Search
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="table-responsive">
+
+                <table class="table table-hover align-middle">
+
+                    <thead class="table-dark">
+
+                        <tr>
+
+                            <th>ID</th>
+                            <th>Customer</th>
+                            <th>Vehicle</th>
+                            <th>Service</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Status</th>
+                            <th width="220">Action</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>1</td>
+                            <td>Ayush Jani</td>
+                            <td>Honda City</td>
+                            <td>Engine Service</td>
+                            <td>10/07/2026</td>
+                            <td>10:00 AM</td>
+
+                            <td>
+
+                                <span class="badge bg-success">
+
+                                    Confirmed
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <a asp-action="Details"
+                                   class="btn btn-info btn-sm">
+
+                                    <i class="fa-solid fa-eye"></i>
+
+                                </a>
+
+                                <a asp-action="Edit"
+                                   class="btn btn-warning btn-sm">
+
+                                    <i class="fa-solid fa-pen"></i>
+
+                                </a>
+
+                                <a asp-action="Cancel"
+                                   class="btn btn-danger btn-sm">
+
+                                    <i class="fa-solid fa-trash"></i>
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>2</td>
+                            <td>Rahul Patel</td>
+                            <td>Swift</td>
+                            <td>Oil Change</td>
+                            <td>12/07/2026</td>
+                            <td>11:30 AM</td>
+
+                            <td>
+
+                                <span class="badge bg-warning text-dark">
+
+                                    Pending
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <a asp-action="Details"
+                                   class="btn btn-info btn-sm">
+
+                                    <i class="fa-solid fa-eye"></i>
+
+                                </a>
+
+                                <a asp-action="Edit"
+                                   class="btn btn-warning btn-sm">
+
+                                    <i class="fa-solid fa-pen"></i>
+
+                                </a>
+
+                                <a asp-action="Cancel"
+                                   class="btn btn-danger btn-sm">
+
+                                    <i class="fa-solid fa-trash"></i>
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>3</td>
+                            <td>Priya Shah</td>
+                            <td>Hyundai i20</td>
+                            <td>Brake Repair</td>
+                            <td>15/07/2026</td>
+                            <td>03:00 PM</td>
+
+                            <td>
+
+                                <span class="badge bg-primary">
+
+                                    Completed
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <a asp-action="Details"
+                                   class="btn btn-info btn-sm">
+
+                                    <i class="fa-solid fa-eye"></i>
+
+                                </a>
+
+                                <a asp-action="Edit"
+                                   class="btn btn-warning btn-sm">
+
+                                    <i class="fa-solid fa-pen"></i>
+
+                                </a>
+
+                                <a asp-action="Cancel"
+                                   class="btn btn-danger btn-sm">
+
+                                    <i class="fa-solid fa-trash"></i>
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

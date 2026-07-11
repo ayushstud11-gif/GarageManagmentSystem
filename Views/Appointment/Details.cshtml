@@ -1,0 +1,301 @@
+﻿@{
+    ViewData["Title"] = "Appointment Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-5">
+
+    <div class="row">
+
+        <div class="col-lg-12">
+
+            <div class="card shadow-lg border-0 rounded-4">
+
+                <div class="card-header bg-warning">
+
+                    <div class="d-flex justify-content-between align-items-center">
+
+                        <h3 class="fw-bold text-dark">
+
+                            <i class="fa-solid fa-calendar-check"></i>
+
+                            Appointment Details
+
+                        </h3>
+
+                        <span class="badge bg-dark fs-6">
+
+                            Appointment ID : AP-1001
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="card-body">
+
+                    <div class="row">
+
+                        <!-- Customer Information -->
+
+                        <div class="col-lg-6 mb-4">
+
+                            <div class="card border-0 shadow-sm">
+
+                                <div class="card-header bg-primary text-white">
+
+                                    Customer Information
+
+                                </div>
+
+                                <div class="card-body">
+
+                                    <table class="table table-borderless">
+
+                                        <tr>
+                                            <th>Name</th>
+                                            <td>Ayush Jani</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Mobile</th>
+                                            <td>9876543210</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Email</th>
+                                            <td>ayush@gmail.com</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Address</th>
+                                            <td>Kodinar, Gujarat</td>
+                                        </tr>
+
+                                    </table>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Vehicle Information -->
+
+                        <div class="col-lg-6 mb-4">
+
+                            <div class="card border-0 shadow-sm">
+
+                                <div class="card-header bg-success text-white">
+
+                                    Vehicle Information
+
+                                </div>
+
+                                <div class="card-body">
+
+                                    <table class="table table-borderless">
+
+                                        <tr>
+                                            <th>Vehicle No</th>
+                                            <td>GJ11AB1234</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Brand</th>
+                                            <td>Honda</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Model</th>
+                                            <td>City ZX</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Fuel Type</th>
+                                            <td>Petrol</td>
+                                        </tr>
+
+                                    </table>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Appointment Information -->
+
+                        <div class="col-lg-6 mb-4">
+
+                            <div class="card border-0 shadow-sm">
+
+                                <div class="card-header bg-info text-white">
+
+                                    Appointment Information
+
+                                </div>
+
+                                <div class="card-body">
+
+                                    <table class="table table-borderless">
+
+                                        <tr>
+                                            <th>Date</th>
+                                            <td>15 July 2026</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Time</th>
+                                            <td>10:30 AM</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Mechanic</th>
+                                            <td>Rajesh Patel</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Status</th>
+                                            <td>
+
+                                                <span class="badge bg-success">
+
+                                                    Confirmed
+
+                                                </span>
+
+                                            </td>
+                                        </tr>
+
+                                    </table>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Service Information -->
+
+                        <div class="col-lg-6 mb-4">
+
+                            <div class="card border-0 shadow-sm">
+
+                                <div class="card-header bg-danger text-white">
+
+                                    Service Information
+
+                                </div>
+
+                                <div class="card-body">
+
+                                    <table class="table table-borderless">
+
+                                        <tr>
+                                            <th>Service</th>
+                                            <td>General Service</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Estimated Cost</th>
+                                            <td>₹2,500</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Payment</th>
+                                            <td>
+
+                                                <span class="badge bg-warning text-dark">
+
+                                                    Pending
+
+                                                </span>
+
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Estimated Time</th>
+                                            <td>3 Hours</td>
+                                        </tr>
+
+                                    </table>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Problem Description -->
+
+                        <div class="col-lg-12">
+
+                            <div class="card border-0 shadow-sm">
+
+                                <div class="card-header bg-secondary text-white">
+
+                                    Problem Description
+
+                                </div>
+
+                                <div class="card-body">
+
+                                    <p>
+
+                                        Customer reported unusual engine noise,
+                                        reduced pickup and vibration while driving.
+                                        Vehicle requires complete inspection and servicing.
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="text-center mt-5">
+
+                        <a asp-action="Edit"
+                           class="btn btn-warning btn-lg">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                            Edit
+
+                        </a>
+
+                        <a asp-action="Cancel"
+                           class="btn btn-danger btn-lg ms-2">
+
+                            <i class="fa-solid fa-ban"></i>
+
+                            Cancel Appointment
+
+                        </a>
+
+                        <a asp-action="Index"
+                           class="btn btn-secondary btn-lg ms-2">
+
+                            <i class="fa-solid fa-arrow-left"></i>
+
+                            Back
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

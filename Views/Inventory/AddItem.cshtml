@@ -1,0 +1,289 @@
+﻿@{
+    ViewData["Title"] = "Add Inventory Item";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-4">
+
+    <div class="card shadow-lg border-0 rounded-4">
+
+        <div class="card-header bg-warning text-dark">
+
+            <h3 class="mb-0">
+
+                <i class="fa-solid fa-box-open"></i>
+
+                Add New Inventory Item
+
+            </h3>
+
+        </div>
+
+        <div class="card-body">
+
+            <form>
+
+                <div class="row">
+
+                    <!-- Part Number -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="form-label fw-bold">
+
+                            Part Number
+
+                        </label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="PRT-1001">
+
+                    </div>
+
+                    <!-- Item Name -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="form-label fw-bold">
+
+                            Item Name
+
+                        </label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Engine Oil">
+
+                    </div>
+
+                    <!-- Category -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="form-label fw-bold">
+
+                            Category
+
+                        </label>
+
+                        <select class="form-select">
+
+                            <option>Select Category</option>
+                            <option>Engine Parts</option>
+                            <option>Brake Parts</option>
+                            <option>Battery</option>
+                            <option>Oil</option>
+                            <option>Tyre</option>
+                            <option>Suspension</option>
+                            <option>Electrical</option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Brand -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="form-label fw-bold">
+
+                            Brand
+
+                        </label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Castrol">
+
+                    </div>
+
+                    <!-- Supplier -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="form-label fw-bold">
+
+                            Supplier Name
+
+                        </label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="ABC Auto Parts">
+
+                    </div>
+
+                    <!-- Quantity -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="form-label fw-bold">
+
+                            Quantity
+
+                        </label>
+
+                        <input type="number"
+                               class="form-control"
+                               placeholder="100">
+
+                    </div>
+
+                    <!-- Purchase Price -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="form-label fw-bold">
+
+                            Purchase Price (₹)
+
+                        </label>
+
+                        <input type="number"
+                               class="form-control"
+                               placeholder="1000">
+
+                    </div>
+
+                    <!-- Selling Price -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="form-label fw-bold">
+
+                            Selling Price (₹)
+
+                        </label>
+
+                        <input type="number"
+                               class="form-control"
+                               placeholder="1250">
+
+                    </div>
+
+                    <!-- Minimum Stock -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="form-label fw-bold">
+
+                            Minimum Stock
+
+                        </label>
+
+                        <input type="number"
+                               class="form-control"
+                               placeholder="10">
+
+                    </div>
+
+                    <!-- Rack Number -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="form-label fw-bold">
+
+                            Rack Number
+
+                        </label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="R-12">
+
+                    </div>
+
+                    <!-- Expiry -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="form-label fw-bold">
+
+                            Expiry Date (Optional)
+
+                        </label>
+
+                        <input type="date"
+                               class="form-control">
+
+                    </div>
+
+                    <!-- Status -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="form-label fw-bold">
+
+                            Status
+
+                        </label>
+
+                        <select class="form-select">
+
+                            <option>Available</option>
+                            <option>Low Stock</option>
+                            <option>Out Of Stock</option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Description -->
+
+                    <div class="col-12 mb-4">
+
+                        <label class="form-label fw-bold">
+
+                            Description
+
+                        </label>
+
+                        <textarea class="form-control"
+                                  rows="4"
+                                  placeholder="Enter Item Description"></textarea>
+
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <div class="text-center">
+
+                    <button type="submit"
+                            class="btn btn-success btn-lg">
+
+                        <i class="fa-solid fa-floppy-disk"></i>
+
+                        Save Item
+
+                    </button>
+
+                    <button type="reset"
+                            class="btn btn-warning btn-lg ms-2">
+
+                        <i class="fa-solid fa-rotate"></i>
+
+                        Reset
+
+                    </button>
+
+                    <a asp-action="Index"
+                       class="btn btn-secondary btn-lg ms-2">
+
+                        <i class="fa-solid fa-arrow-left"></i>
+
+                        Back
+
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>

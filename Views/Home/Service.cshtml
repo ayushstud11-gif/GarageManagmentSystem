@@ -1,0 +1,267 @@
+﻿@{
+    ViewData["Title"] = "Our Services";
+}
+
+<!-- Banner -->
+
+<section class="bg-dark text-white py-5">
+
+    <div class="container text-center">
+
+        <h1 class="display-4 fw-bold">
+            Our Services
+        </h1>
+
+        <p class="lead">
+            Professional Vehicle Repair & Maintenance Solutions
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Services -->
+
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card border-0 shadow h-100">
+
+                    <img src="~/images/oil.jpg" class="card-img-top">
+
+                    <div class="card-body text-center">
+
+                        <i class="fa-solid fa-oil-can fa-3x text-warning mb-3"></i>
+
+                        <h4>Oil Change</h4>
+
+                        <p>
+                            Premium engine oil replacement with genuine products.
+                        </p>
+
+                        <a href="#" class="btn btn-warning">
+                            Read More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card border-0 shadow h-100">
+
+                    <img src="~/images/engine.jpg" class="card-img-top">
+
+                    <div class="card-body text-center">
+
+                        <i class="fa-solid fa-gears fa-3x text-warning mb-3"></i>
+
+                        <h4>Engine Repair</h4>
+
+                        <p>
+                            Complete engine diagnostics and repair service.
+                        </p>
+
+                        <a href="#" class="btn btn-warning">
+                            Read More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card border-0 shadow h-100">
+
+                    <img src="~/images/brake.jpg" class="card-img-top">
+
+                    <div class="card-body text-center">
+
+                        <i class="fa-solid fa-car fa-3x text-warning mb-3"></i>
+
+                        <h4>Brake Service</h4>
+
+                        <p>
+                            Complete brake inspection and replacement.
+                        </p>
+
+                        <a href="#" class="btn btn-warning">
+                            Read More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card border-0 shadow h-100">
+
+                    <img src="~/images/battery.jpg" class="card-img-top">
+
+                    <div class="card-body text-center">
+
+                        <i class="fa-solid fa-car-battery fa-3x text-warning mb-3"></i>
+
+                        <h4>Battery Service</h4>
+
+                        <p>
+                            Battery testing, charging and replacement.
+                        </p>
+
+                        <a href="#" class="btn btn-warning">
+                            Read More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card border-0 shadow h-100">
+
+                    <img src="~/images/ac.jpg" class="card-img-top">
+
+                    <div class="card-body text-center">
+
+                        <i class="fa-solid fa-snowflake fa-3x text-warning mb-3"></i>
+
+                        <h4>AC Repair</h4>
+
+                        <p>
+                            Car air conditioning inspection and servicing.
+                        </p>
+
+                        <a href="#" class="btn btn-warning">
+                            Read More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card border-0 shadow h-100">
+
+                    <img src="~/images/wash.jpg" class="card-img-top">
+
+                    <div class="card-body text-center">
+
+                        <i class="fa-solid fa-soap fa-3x text-warning mb-3"></i>
+
+                        <h4>Car Wash</h4>
+
+                        <p>
+                            Premium washing, polishing and detailing service.
+                        </p>
+
+                        <a href="#" class="btn btn-warning">
+                            Read More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Why Choose -->
+
+<section class="bg-light py-5">
+
+    <div class="container">
+
+        <div class="row text-center">
+
+            <div class="col-md-3">
+
+                <i class="fa-solid fa-user-gear fa-3x text-warning mb-3"></i>
+
+                <h5>Expert Mechanics</h5>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <i class="fa-solid fa-clock fa-3x text-warning mb-3"></i>
+
+                <h5>Quick Service</h5>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <i class="fa-solid fa-award fa-3x text-warning mb-3"></i>
+
+                <h5>Quality Parts</h5>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <i class="fa-solid fa-headset fa-3x text-warning mb-3"></i>
+
+                <h5>24×7 Support</h5>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="bg-warning py-5">
+
+    <div class="container text-center">
+
+        <h2 class="fw-bold">
+
+            Need Professional Vehicle Service?
+
+        </h2>
+
+        <p>
+
+            Book your appointment today and get your vehicle serviced by our experts.
+
+        </p>
+
+        <a asp-controller="Appointment"
+           asp-action="Create"
+           class="btn btn-dark btn-lg">
+
+            Book Appointment
+
+        </a>
+
+    </div>
+
+</section>

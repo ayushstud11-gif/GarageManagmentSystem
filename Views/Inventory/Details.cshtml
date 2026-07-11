@@ -1,0 +1,250 @@
+﻿@{
+    ViewData["Title"] = "Inventory Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-4">
+
+    <div class="card shadow-lg border-0 rounded-4">
+
+        <!-- Header -->
+
+        <div class="card-header bg-dark text-white">
+
+            <h3 class="mb-0">
+
+                <i class="fa-solid fa-box"></i>
+
+                Inventory Item Details
+
+            </h3>
+
+        </div>
+
+        <div class="card-body">
+
+            <div class="row">
+
+                <!-- LEFT SIDE -->
+
+                <div class="col-md-6">
+
+                    <div class="card border-primary mb-4">
+
+                        <div class="card-header bg-primary text-white">
+
+                            Item Information
+
+                        </div>
+
+                        <div class="card-body">
+
+                            <table class="table table-borderless">
+
+                                <tr>
+                                    <th>Part Number</th>
+                                    <td>PRT-1001</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Item Name</th>
+                                    <td>Engine Oil</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Category</th>
+                                    <td>Oil</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Brand</th>
+                                    <td>Castrol</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Supplier</th>
+                                    <td>ABC Auto Parts</td>
+                                </tr>
+
+                            </table>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT SIDE -->
+
+                <div class="col-md-6">
+
+                    <div class="card border-success mb-4">
+
+                        <div class="card-header bg-success text-white">
+
+                            Stock & Pricing
+
+                        </div>
+
+                        <div class="card-body">
+
+                            <table class="table table-borderless">
+
+                                <tr>
+                                    <th>Stock Quantity</th>
+                                    <td>50</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Minimum Stock</th>
+                                    <td>10</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Purchase Price</th>
+                                    <td>₹950</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Selling Price</th>
+                                    <td>₹1250</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Status</th>
+                                    <td>
+                                        <span class="badge bg-success">
+                                            Available
+                                        </span>
+                                    </td>
+                                </tr>
+
+                            </table>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- EXTRA INFO -->
+
+            <div class="card border-warning mb-4">
+
+                <div class="card-header bg-warning">
+
+                    Description
+
+                </div>
+
+                <div class="card-body">
+
+                    <p>
+                        Premium Engine Oil designed for high performance petrol and diesel engines.
+                        Provides smooth engine operation and long life protection.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- SUMMARY CARDS -->
+
+            <div class="row text-center mb-4">
+
+                <div class="col-md-4">
+
+                    <div class="card shadow border-0">
+
+                        <div class="card-body">
+
+                            <i class="fa-solid fa-boxes-stacked fa-3x text-primary"></i>
+
+                            <h4 class="mt-2">50</h4>
+
+                            <p>Total Stock</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card shadow border-0">
+
+                        <div class="card-body">
+
+                            <i class="fa-solid fa-triangle-exclamation fa-3x text-warning"></i>
+
+                            <h4 class="mt-2">10</h4>
+
+                            <p>Minimum Stock Level</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card shadow border-0">
+
+                        <div class="card-body">
+
+                            <i class="fa-solid fa-indian-rupee-sign fa-3x text-success"></i>
+
+                            <h4 class="mt-2">₹1250</h4>
+
+                            <p>Selling Price</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- BUTTONS -->
+
+            <div class="text-center">
+
+                <a asp-action="Edit"
+                   class="btn btn-primary btn-lg">
+
+                    <i class="fa-solid fa-pen"></i>
+
+                    Edit Item
+
+                </a>
+
+                <a asp-action="Index"
+                   class="btn btn-secondary btn-lg ms-2">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Back
+
+                </a>
+
+                <a asp-action="Delete"
+                   class="btn btn-danger btn-lg ms-2">
+
+                    <i class="fa-solid fa-trash"></i>
+
+                    Delete
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

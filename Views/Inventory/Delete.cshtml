@@ -1,0 +1,135 @@
+﻿@{
+    ViewData["Title"] = "Delete Inventory Item";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-lg-8">
+
+            <!-- Danger Card -->
+
+            <div class="card shadow-lg border-danger">
+
+                <div class="card-header bg-danger text-white">
+
+                    <h3 class="mb-0">
+
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+
+                        Delete Inventory Item
+
+                    </h3>
+
+                </div>
+
+                <div class="card-body">
+
+                    <div class="alert alert-warning">
+
+                        ⚠️ Are you sure you want to delete this item?
+                        This action cannot be undone.
+
+                    </div>
+
+                    <!-- Item Preview -->
+
+                    <div class="card border-dark mb-4">
+
+                        <div class="card-header bg-dark text-white">
+
+                            Item Preview
+
+                        </div>
+
+                        <div class="card-body">
+
+                            <table class="table table-borderless">
+
+                                <tr>
+                                    <th>Part Number</th>
+                                    <td>PRT-1001</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Item Name</th>
+                                    <td>Engine Oil</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Category</th>
+                                    <td>Oil</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Brand</th>
+                                    <td>Castrol</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Stock</th>
+                                    <td>
+                                        <span class="badge bg-warning text-dark">
+                                            50
+                                        </span>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th>Price</th>
+                                    <td>₹1250</td>
+                                </tr>
+
+                            </table>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Warning Box -->
+
+                    <div class="alert alert-danger">
+
+                        ❌ Once deleted, all stock and item records will be permanently removed.
+
+                    </div>
+
+                    <!-- Buttons -->
+
+                    <div class="text-center">
+
+                        <form method="post">
+
+                            <button type="submit"
+                                    class="btn btn-danger btn-lg">
+
+                                <i class="fa-solid fa-trash"></i>
+
+                                Yes, Delete
+
+                            </button>
+
+                            <a asp-action="Index"
+                               class="btn btn-secondary btn-lg ms-2">
+
+                                <i class="fa-solid fa-arrow-left"></i>
+
+                                Cancel
+
+                            </a>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

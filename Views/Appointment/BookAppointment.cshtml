@@ -1,0 +1,242 @@
+﻿@{
+    ViewData["Title"] = "Book Appointment";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-lg-10">
+
+            <div class="card shadow-lg border-0 rounded-4">
+
+                <div class="card-header bg-warning">
+
+                    <h3 class="fw-bold text-dark mb-0">
+
+                        <i class="fa-solid fa-calendar-plus"></i>
+
+                        Book New Appointment
+
+                    </h3>
+
+                </div>
+
+                <div class="card-body p-5">
+
+                    <form method="post">
+
+                        <div class="row">
+
+                            <div class="col-md-6 mb-4">
+
+                                <label class="fw-bold">
+
+                                    Customer Name
+
+                                </label>
+
+                                <input type="text"
+                                       class="form-control form-control-lg"
+                                       placeholder="Enter Customer Name">
+
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+
+                                <label class="fw-bold">
+
+                                    Mobile Number
+
+                                </label>
+
+                                <input type="text"
+                                       class="form-control form-control-lg"
+                                       placeholder="Enter Mobile Number">
+
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+
+                                <label class="fw-bold">
+
+                                    Email Address
+
+                                </label>
+
+                                <input type="email"
+                                       class="form-control form-control-lg"
+                                       placeholder="Enter Email">
+
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+
+                                <label class="fw-bold">
+
+                                    Vehicle Number
+
+                                </label>
+
+                                <input type="text"
+                                       class="form-control form-control-lg"
+                                       placeholder="GJ-11-AB-1234">
+
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+
+                                <label class="fw-bold">
+
+                                    Vehicle Brand
+
+                                </label>
+
+                                <select class="form-select form-select-lg">
+
+                                    <option>Select Brand</option>
+                                    <option>Maruti Suzuki</option>
+                                    <option>Hyundai</option>
+                                    <option>Honda</option>
+                                    <option>Tata</option>
+                                    <option>Mahindra</option>
+                                    <option>Toyota</option>
+                                    <option>Kia</option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+
+                                <label class="fw-bold">
+
+                                    Vehicle Model
+
+                                </label>
+
+                                <input type="text"
+                                       class="form-control form-control-lg"
+                                       placeholder="Enter Model">
+
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+
+                                <label class="fw-bold">
+
+                                    Service Type
+
+                                </label>
+
+                                <select class="form-select form-select-lg">
+
+                                    <option>Select Service</option>
+                                    <option>General Service</option>
+                                    <option>Oil Change</option>
+                                    <option>Engine Repair</option>
+                                    <option>Brake Repair</option>
+                                    <option>AC Service</option>
+                                    <option>Wheel Alignment</option>
+                                    <option>Battery Replacement</option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+
+                                <label class="fw-bold">
+
+                                    Mechanic
+
+                                </label>
+
+                                <select class="form-select form-select-lg">
+
+                                    <option>Select Mechanic</option>
+                                    <option>Rajesh Patel</option>
+                                    <option>Mahesh Solanki</option>
+                                    <option>Amit Parmar</option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+
+                                <label class="fw-bold">
+
+                                    Appointment Date
+
+                                </label>
+
+                                <input type="date"
+                                       class="form-control form-control-lg">
+
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+
+                                <label class="fw-bold">
+
+                                    Appointment Time
+
+                                </label>
+
+                                <input type="time"
+                                       class="form-control form-control-lg">
+
+                            </div>
+
+                            <div class="col-12 mb-4">
+
+                                <label class="fw-bold">
+
+                                    Problem Description
+
+                                </label>
+
+                                <textarea class="form-control"
+                                          rows="5"
+                                          placeholder="Describe the vehicle problem..."></textarea>
+
+                            </div>
+
+                        </div>
+
+                        <div class="text-center">
+
+                            <button type="submit"
+                                    class="btn btn-warning btn-lg px-5">
+
+                                <i class="fa-solid fa-calendar-check"></i>
+
+                                Book Appointment
+
+                            </button>
+
+                            <a asp-controller="Appointment"
+                               asp-action="Index"
+                               class="btn btn-secondary btn-lg px-5 ms-3">
+
+                                <i class="fa-solid fa-arrow-left"></i>
+
+                                Back
+
+                            </a>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

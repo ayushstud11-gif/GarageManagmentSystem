@@ -1,0 +1,401 @@
+﻿@{
+    ViewData["Title"] = "Print Bill";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+
+    @@media print {
+
+        .no-print {
+            display: none !important;
+        }
+
+        body {
+            background: white;
+        }
+
+        .card {
+            border: none !important;
+            box-shadow: none !important;
+        }
+    }
+
+    .invoice-header {
+        border-bottom: 3px solid #ffc107;
+        margin-bottom: 20px;
+        padding-bottom: 15px;
+    }
+
+</style>
+
+<div class="container my-4">
+
+    <div class="card shadow-lg">
+
+        <div class="card-body p-5">
+
+            <!-- Garage Header -->
+
+            <div class="invoice-header">
+
+                <div class="row">
+
+                    <div class="col-md-8">
+
+                        <h1 class="fw-bold text-warning">
+
+                            GARAGE MANAGEMENT SYSTEM
+
+                        </h1>
+
+                        <h5>ABC Auto Garage</h5>
+
+                        <p class="mb-1">
+
+                            Kodinar, Gujarat - 362720
+
+                        </p>
+
+                        <p class="mb-1">
+
+                            +91 9876543210
+
+                        </p>
+
+                        <p>
+
+                            garage@gmail.com
+
+                        </p>
+
+                    </div>
+
+                    <div class="col-md-4 text-end">
+
+                        <h2 class="fw-bold">
+
+                            TAX INVOICE
+
+                        </h2>
+
+                        <h5>
+
+                            Invoice No : INV-1001
+
+                        </h5>
+
+                        <h6>
+
+                            Date : 06/07/2026
+
+                        </h6>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Customer -->
+
+            <div class="row mb-4">
+
+                <div class="col-md-6">
+
+                    <h5 class="fw-bold">
+
+                        Customer Details
+
+                    </h5>
+
+                    <hr>
+
+                    <p><b>Name :</b> Ayush Jani</p>
+
+                    <p><b>Mobile :</b> 9876543210</p>
+
+                    <p><b>Email :</b> ayush@gmail.com</p>
+
+                    <p><b>Address :</b> Kodinar</p>
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <h5 class="fw-bold">
+
+                        Vehicle Details
+
+                    </h5>
+
+                    <hr>
+
+                    <p><b>Vehicle :</b> Honda City</p>
+
+                    <p><b>Vehicle No :</b> GJ11AB1234</p>
+
+                    <p><b>Mechanic :</b> Rajesh Patel</p>
+
+                    <p><b>Service :</b> General Service</p>
+
+                </div>
+
+            </div>
+
+            <!-- Bill -->
+
+            <table class="table table-bordered">
+
+                <thead class="table-dark">
+
+                    <tr>
+
+                        <th>#</th>
+
+                        <th>Description</th>
+
+                        <th>Qty</th>
+
+                        <th>Rate</th>
+
+                        <th>Total</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>1</td>
+
+                        <td>General Service</td>
+
+                        <td>1</td>
+
+                        <td>₹2,000</td>
+
+                        <td>₹2,000</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>2</td>
+
+                        <td>Engine Oil</td>
+
+                        <td>1</td>
+
+                        <td>₹1,800</td>
+
+                        <td>₹1,800</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>3</td>
+
+                        <td>Oil Filter</td>
+
+                        <td>1</td>
+
+                        <td>₹500</td>
+
+                        <td>₹500</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>4</td>
+
+                        <td>Labour Charge</td>
+
+                        <td>1</td>
+
+                        <td>₹2,000</td>
+
+                        <td>₹2,000</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+            <!-- Total -->
+
+            <div class="row">
+
+                <div class="col-md-6">
+
+                    <h5>
+
+                        Payment Information
+
+                    </h5>
+
+                    <hr>
+
+                    <p>
+
+                        <b>Method :</b> Cash
+
+                    </p>
+
+                    <p>
+
+                        <b>Status :</b>
+
+                        <span class="badge bg-success">
+
+                            Paid
+
+                        </span>
+
+                    </p>
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <table class="table table-bordered">
+
+                        <tr>
+
+                            <th>Sub Total</th>
+
+                            <td class="text-end">
+
+                                ₹6,300
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <th>GST (18%)</th>
+
+                            <td class="text-end">
+
+                                ₹1,134
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <th>Discount</th>
+
+                            <td class="text-end">
+
+                                ₹500
+
+                            </td>
+
+                        </tr>
+
+                        <tr class="table-warning">
+
+                            <th>Grand Total</th>
+
+                            <th class="text-end">
+
+                                ₹6,934
+
+                            </th>
+
+                        </tr>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+            <!-- Footer -->
+
+            <div class="row mt-5">
+
+                <div class="col-md-6">
+
+                    <h6>
+
+                        Terms & Conditions
+
+                    </h6>
+
+                    <ul>
+
+                        <li>Goods once sold will not be returned.</li>
+
+                        <li>Warranty applicable only on selected spare parts.</li>
+
+                        <li>Please keep this invoice for future reference.</li>
+
+                    </ul>
+
+                </div>
+
+                <div class="col-md-6 text-end">
+
+                    <br><br><br>
+
+                    _______________________
+
+                    <br>
+
+                    Authorized Signature
+
+                </div>
+
+            </div>
+
+            <!-- Buttons -->
+
+            <div class="text-center mt-5 no-print">
+
+                <button onclick="window.print()"
+                        class="btn btn-primary btn-lg">
+
+                    <i class="fa-solid fa-print"></i>
+
+                    Print Bill
+
+                </button>
+
+                <a asp-action="Invoice"
+                   class="btn btn-warning btn-lg ms-2">
+
+                    <i class="fa-solid fa-eye"></i>
+
+                    View Invoice
+
+                </a>
+
+                <a asp-action="Index"
+                   class="btn btn-secondary btn-lg ms-2">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Back
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+@functions {
+    private void Write(object media) => throw new NotImplementedException();
+
+}

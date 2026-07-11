@@ -1,0 +1,309 @@
+﻿@{
+    ViewData["Title"] = "Contact Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-lg-10">
+
+            <div class="card shadow-lg border-0 rounded-4">
+
+                <div class="card-header bg-primary text-white">
+
+                    <div class="d-flex justify-content-between align-items-center">
+
+                        <h3 class="mb-0">
+
+                            <i class="fa-solid fa-address-book"></i>
+
+                            Contact Details
+
+                        </h3>
+
+                        <span class="badge bg-success fs-6">
+
+                            New
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="card-body">
+
+                    <div class="row">
+
+                        <!-- Customer Information -->
+
+                        <div class="col-md-6">
+
+                            <div class="card border-primary mb-4">
+
+                                <div class="card-header bg-primary text-white">
+
+                                    Customer Information
+
+                                </div>
+
+                                <div class="card-body">
+
+                                    <table class="table table-borderless">
+
+                                        <tr>
+                                            <th width="40%">Full Name</th>
+                                            <td>Ayush Jani</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Mobile</th>
+                                            <td>9876543210</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Email</th>
+                                            <td>ayush@gmail.com</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Preferred Contact</th>
+                                            <td>Phone</td>
+                                        </tr>
+
+                                    </table>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Vehicle -->
+
+                        <div class="col-md-6">
+
+                            <div class="card border-success mb-4">
+
+                                <div class="card-header bg-success text-white">
+
+                                    Vehicle Details
+
+                                </div>
+
+                                <div class="card-body">
+
+                                    <table class="table table-borderless">
+
+                                        <tr>
+                                            <th width="40%">Vehicle No</th>
+                                            <td>GJ11AB1234</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Vehicle</th>
+                                            <td>Honda City</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Model</th>
+                                            <td>ZX Petrol</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Year</th>
+                                            <td>2024</td>
+                                        </tr>
+
+                                    </table>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Contact Information -->
+
+                    <div class="card border-warning mb-4">
+
+                        <div class="card-header bg-warning">
+
+                            <strong>
+
+                                Contact Information
+
+                            </strong>
+
+                        </div>
+
+                        <div class="card-body">
+
+                            <div class="row">
+
+                                <div class="col-md-6">
+
+                                    <p>
+
+                                        <strong>Subject :</strong>
+
+                                        General Service
+
+                                    </p>
+
+                                </div>
+
+                                <div class="col-md-6">
+
+                                    <p>
+
+                                        <strong>Contact Date :</strong>
+
+                                        07/07/2026
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                <label class="fw-bold">
+
+                                    Customer Address
+
+                                </label>
+
+                                <textarea class="form-control"
+                                          rows="3"
+                                          readonly>
+
+Kodinar, Gir Somnath, Gujarat
+
+                                </textarea>
+
+                            </div>
+
+                            <div>
+
+                                <label class="fw-bold">
+
+                                    Customer Message
+
+                                </label>
+
+                                <textarea class="form-control"
+                                          rows="5"
+                                          readonly>
+
+My car engine is making unusual noise during startup.
+Please inspect the engine and provide a quotation for repair.
+
+                                </textarea>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Status -->
+
+                    <div class="card border-info">
+
+                        <div class="card-header bg-info text-white">
+
+                            Contact Status
+
+                        </div>
+
+                        <div class="card-body">
+
+                            <div class="row">
+
+                                <div class="col-md-4">
+
+                                    <label class="fw-bold">
+
+                                        Current Status
+
+                                    </label>
+
+                                    <select class="form-select">
+
+                                        <option>New</option>
+                                        <option>Read</option>
+                                        <option>In Progress</option>
+                                        <option>Completed</option>
+                                        <option>Closed</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="col-md-8">
+
+                                    <label class="fw-bold">
+
+                                        Admin Notes
+
+                                    </label>
+
+                                    <textarea class="form-control"
+                                              rows="3"
+                                              placeholder="Write internal notes..."></textarea>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Buttons -->
+
+                    <div class="text-center mt-5">
+
+                        <a asp-action="Create"
+                           class="btn btn-warning btn-lg">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                            Edit
+
+                        </a>
+
+                        <button class="btn btn-success btn-lg ms-2">
+
+                            <i class="fa-solid fa-check"></i>
+
+                            Update Status
+
+                        </button>
+
+                        <a asp-action="Index"
+                           class="btn btn-secondary btn-lg ms-2">
+
+                            <i class="fa-solid fa-arrow-left"></i>
+
+                            Back
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

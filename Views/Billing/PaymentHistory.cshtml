@@ -1,0 +1,405 @@
+﻿@{
+    ViewData["Title"] = "Payment History";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container-fluid py-4">
+
+    <!-- Header -->
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+
+        <div>
+
+            <h2 class="fw-bold">
+
+                <i class="fa-solid fa-clock-rotate-left text-warning"></i>
+
+                Payment History
+
+            </h2>
+
+            <p class="text-muted">
+
+                View Customer Payment Records
+
+            </p>
+
+        </div>
+
+        <a asp-action="GenerateBill"
+           class="btn btn-warning">
+
+            <i class="fa-solid fa-plus"></i>
+
+            New Bill
+
+        </a>
+
+    </div>
+
+    <!-- Summary Cards -->
+
+    <div class="row mb-4">
+
+        <div class="col-lg-3">
+
+            <div class="card border-0 shadow">
+
+                <div class="card-body text-center">
+
+                    <i class="fa-solid fa-wallet fa-3x text-success"></i>
+
+                    <h3 class="mt-3">
+
+                        ₹1,25,500
+
+                    </h3>
+
+                    <p>Total Collection</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-3">
+
+            <div class="card border-0 shadow">
+
+                <div class="card-body text-center">
+
+                    <i class="fa-solid fa-money-bill-wave fa-3x text-primary"></i>
+
+                    <h3 class="mt-3">
+
+                        52
+
+                    </h3>
+
+                    <p>Paid Bills</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-3">
+
+            <div class="card border-0 shadow">
+
+                <div class="card-body text-center">
+
+                    <i class="fa-solid fa-hourglass-half fa-3x text-warning"></i>
+
+                    <h3 class="mt-3">
+
+                        8
+
+                    </h3>
+
+                    <p>Pending Bills</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-3">
+
+            <div class="card border-0 shadow">
+
+                <div class="card-body text-center">
+
+                    <i class="fa-solid fa-file-invoice-dollar fa-3x text-danger"></i>
+
+                    <h3 class="mt-3">
+
+                        60
+
+                    </h3>
+
+                    <p>Total Bills</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Search -->
+
+    <div class="card shadow border-0">
+
+        <div class="card-body">
+
+            <div class="row mb-4">
+
+                <div class="col-md-3">
+
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Customer Name">
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Invoice No">
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <select class="form-select">
+
+                        <option>All Status</option>
+                        <option>Paid</option>
+                        <option>Pending</option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <select class="form-select">
+
+                        <option>Payment Mode</option>
+                        <option>Cash</option>
+                        <option>UPI</option>
+                        <option>Card</option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <input type="date"
+                           class="form-control">
+
+                </div>
+
+                <div class="col-md-1">
+
+                    <button class="btn btn-dark w-100">
+
+                        <i class="fa-solid fa-search"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Table -->
+
+            <div class="table-responsive">
+
+                <table class="table table-hover align-middle">
+
+                    <thead class="table-dark">
+
+                        <tr>
+
+                            <th>Invoice</th>
+                            <th>Customer</th>
+                            <th>Vehicle</th>
+                            <th>Date</th>
+                            <th>Amount</th>
+                            <th>Method</th>
+                            <th>Status</th>
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>INV-1001</td>
+                            <td>Ayush Jani</td>
+                            <td>Honda City</td>
+                            <td>05/07/2026</td>
+                            <td>₹8,500</td>
+                            <td>UPI</td>
+
+                            <td>
+
+                                <span class="badge bg-success">
+
+                                    Paid
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <a asp-action="Invoice"
+                                   class="btn btn-info btn-sm">
+
+                                    <i class="fa-solid fa-eye"></i>
+
+                                </a>
+
+                                <a asp-action="PrintBill"
+                                   class="btn btn-primary btn-sm">
+
+                                    <i class="fa-solid fa-print"></i>
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>INV-1002</td>
+                            <td>Rahul Patel</td>
+                            <td>Swift</td>
+                            <td>06/07/2026</td>
+                            <td>₹4,500</td>
+                            <td>Cash</td>
+
+                            <td>
+
+                                <span class="badge bg-success">
+
+                                    Paid
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <a asp-action="Invoice"
+                                   class="btn btn-info btn-sm">
+
+                                    <i class="fa-solid fa-eye"></i>
+
+                                </a>
+
+                                <a asp-action="PrintBill"
+                                   class="btn btn-primary btn-sm">
+
+                                    <i class="fa-solid fa-print"></i>
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>INV-1003</td>
+                            <td>Priya Shah</td>
+                            <td>Hyundai i20</td>
+                            <td>07/07/2026</td>
+                            <td>₹12,500</td>
+                            <td>Pending</td>
+
+                            <td>
+
+                                <span class="badge bg-warning text-dark">
+
+                                    Pending
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <a asp-action="Invoice"
+                                   class="btn btn-info btn-sm">
+
+                                    <i class="fa-solid fa-eye"></i>
+
+                                </a>
+
+                                <a asp-action="GenerateBill"
+                                   class="btn btn-warning btn-sm">
+
+                                    <i class="fa-solid fa-credit-card"></i>
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <!-- Pagination -->
+
+            <nav class="mt-4">
+
+                <ul class="pagination justify-content-end">
+
+                    <li class="page-item">
+
+                        <a class="page-link">
+
+                            Previous
+
+                        </a>
+
+                    </li>
+
+                    <li class="page-item active">
+
+                        <a class="page-link">
+
+                            1
+
+                        </a>
+
+                    </li>
+
+                    <li class="page-item">
+
+                        <a class="page-link">
+
+                            2
+
+                        </a>
+
+                    </li>
+
+                    <li class="page-item">
+
+                        <a class="page-link">
+
+                            Next
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </div>
+
+</div>

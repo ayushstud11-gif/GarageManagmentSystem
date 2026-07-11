@@ -1,0 +1,344 @@
+﻿@{
+    ViewData["Title"] = "Billing";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container-fluid py-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+
+        <div>
+
+            <h2 class="fw-bold">
+
+                <i class="fa-solid fa-file-invoice-dollar text-warning"></i>
+
+                Billing Management
+
+            </h2>
+
+            <p class="text-muted">
+
+                Manage Customer Bills & Payments
+
+            </p>
+
+        </div>
+
+        <a asp-controller="Billing"
+           asp-action="GenerateBill"
+           class="btn btn-warning btn-lg">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Generate Bill
+
+        </a>
+
+    </div>
+
+    <div class="card shadow border-0 rounded-4">
+
+        <div class="card-body">
+
+            <!-- Search -->
+
+            <div class="row mb-4">
+
+                <div class="col-lg-3">
+
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Search Customer">
+
+                </div>
+
+                <div class="col-lg-3">
+
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Invoice Number">
+
+                </div>
+
+                <div class="col-lg-2">
+
+                    <select class="form-select">
+
+                        <option>All Status</option>
+                        <option>Paid</option>
+                        <option>Pending</option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-lg-2">
+
+                    <input type="date"
+                           class="form-control">
+
+                </div>
+
+                <div class="col-lg-2">
+
+                    <button class="btn btn-dark w-100">
+
+                        Search
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Table -->
+
+            <div class="table-responsive">
+
+                <table class="table table-hover align-middle">
+
+                    <thead class="table-dark">
+
+                        <tr>
+
+                            <th>Invoice No</th>
+
+                            <th>Customer</th>
+
+                            <th>Vehicle</th>
+
+                            <th>Date</th>
+
+                            <th>Total</th>
+
+                            <th>Payment</th>
+
+                            <th>Status</th>
+
+                            <th width="260">
+
+                                Action
+
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>INV-1001</td>
+
+                            <td>Ayush Jani</td>
+
+                            <td>Honda City</td>
+
+                            <td>05/07/2026</td>
+
+                            <td>₹8,500</td>
+
+                            <td>Cash</td>
+
+                            <td>
+
+                                <span class="badge bg-success">
+
+                                    Paid
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <a asp-action="Invoice"
+                                   class="btn btn-info btn-sm">
+
+                                    <i class="fa-solid fa-eye"></i>
+
+                                </a>
+
+                                <a asp-action="PrintBill"
+                                   class="btn btn-primary btn-sm">
+
+                                    <i class="fa-solid fa-print"></i>
+
+                                </a>
+
+                                <a asp-action="PaymentHistory"
+                                   class="btn btn-success btn-sm">
+
+                                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>INV-1002</td>
+
+                            <td>Rahul Patel</td>
+
+                            <td>Swift</td>
+
+                            <td>06/07/2026</td>
+
+                            <td>₹4,300</td>
+
+                            <td>UPI</td>
+
+                            <td>
+
+                                <span class="badge bg-success">
+
+                                    Paid
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <a asp-action="Invoice"
+                                   class="btn btn-info btn-sm">
+
+                                    <i class="fa-solid fa-eye"></i>
+
+                                </a>
+
+                                <a asp-action="PrintBill"
+                                   class="btn btn-primary btn-sm">
+
+                                    <i class="fa-solid fa-print"></i>
+
+                                </a>
+
+                                <a asp-action="PaymentHistory"
+                                   class="btn btn-success btn-sm">
+
+                                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>INV-1003</td>
+
+                            <td>Priya Shah</td>
+
+                            <td>Hyundai i20</td>
+
+                            <td>07/07/2026</td>
+
+                            <td>₹12,500</td>
+
+                            <td>Pending</td>
+
+                            <td>
+
+                                <span class="badge bg-warning text-dark">
+
+                                    Pending
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <a asp-action="Invoice"
+                                   class="btn btn-info btn-sm">
+
+                                    <i class="fa-solid fa-eye"></i>
+
+                                </a>
+
+                                <a asp-action="PrintBill"
+                                   class="btn btn-primary btn-sm">
+
+                                    <i class="fa-solid fa-print"></i>
+
+                                </a>
+
+                                <a asp-action="PaymentHistory"
+                                   class="btn btn-success btn-sm">
+
+                                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <!-- Pagination -->
+
+            <nav class="mt-4">
+
+                <ul class="pagination justify-content-end">
+
+                    <li class="page-item">
+
+                        <a class="page-link" href="#">
+
+                            Previous
+
+                        </a>
+
+                    </li>
+
+                    <li class="page-item active">
+
+                        <a class="page-link" href="#">
+
+                            1
+
+                        </a>
+
+                    </li>
+
+                    <li class="page-item">
+
+                        <a class="page-link" href="#">
+
+                            2
+
+                        </a>
+
+                    </li>
+
+                    <li class="page-item">
+
+                        <a class="page-link" href="#">
+
+                            Next
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </div>
+
+</div>

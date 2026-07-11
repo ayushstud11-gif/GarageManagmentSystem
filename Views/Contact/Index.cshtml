@@ -1,0 +1,308 @@
+﻿@{
+    ViewData["Title"] = "Contact Management";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container-fluid py-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+
+        <div>
+
+            <h2 class="fw-bold">
+
+                <i class="fa-solid fa-address-book text-warning"></i>
+
+                Contact Management
+
+            </h2>
+
+            <p class="text-muted">
+
+                Manage Customer Contact & Enquiries
+
+            </p>
+
+        </div>
+
+        <a asp-controller="Contact"
+           asp-action="Create"
+           class="btn btn-warning btn-lg">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Add Contact
+
+        </a>
+
+    </div>
+
+    <div class="card shadow border-0 rounded-4">
+
+        <div class="card-body">
+
+            <!-- Search Section -->
+
+            <div class="row mb-4">
+
+                <div class="col-md-4">
+
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Search Name">
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Search Mobile">
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <select class="form-select">
+
+                        <option>All Status</option>
+                        <option>New</option>
+                        <option>Read</option>
+                        <option>Closed</option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <button class="btn btn-dark w-100">
+
+                        <i class="fa-solid fa-search"></i>
+
+                        Search
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Contact Table -->
+
+            <div class="table-responsive">
+
+                <table class="table table-hover align-middle">
+
+                    <thead class="table-dark">
+
+                        <tr>
+
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Mobile</th>
+                            <th>Email</th>
+                            <th>Subject</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                            <th width="180">Action</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>1</td>
+
+                            <td>Ayush Jani</td>
+
+                            <td>9876543210</td>
+
+                            <td>ayush@gmail.com</td>
+
+                            <td>Vehicle Service</td>
+
+                            <td>05-07-2026</td>
+
+                            <td>
+
+                                <span class="badge bg-success">
+
+                                    New
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <a asp-action="Details"
+                                   class="btn btn-info btn-sm">
+
+                                    <i class="fa-solid fa-eye"></i>
+
+                                </a>
+
+                                <a asp-action="Create"
+                                   class="btn btn-warning btn-sm">
+
+                                    <i class="fa-solid fa-pen"></i>
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>2</td>
+
+                            <td>Rahul Patel</td>
+
+                            <td>9999999999</td>
+
+                            <td>rahul@gmail.com</td>
+
+                            <td>Brake Repair</td>
+
+                            <td>06-07-2026</td>
+
+                            <td>
+
+                                <span class="badge bg-primary">
+
+                                    Read
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <a asp-action="Details"
+                                   class="btn btn-info btn-sm">
+
+                                    <i class="fa-solid fa-eye"></i>
+
+                                </a>
+
+                                <a asp-action="Create"
+                                   class="btn btn-warning btn-sm">
+
+                                    <i class="fa-solid fa-pen"></i>
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>3</td>
+
+                            <td>Priya Shah</td>
+
+                            <td>8888888888</td>
+
+                            <td>priya@gmail.com</td>
+
+                            <td>Engine Problem</td>
+
+                            <td>07-07-2026</td>
+
+                            <td>
+
+                                <span class="badge bg-danger">
+
+                                    Closed
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <a asp-action="Details"
+                                   class="btn btn-info btn-sm">
+
+                                    <i class="fa-solid fa-eye"></i>
+
+                                </a>
+
+                                <a asp-action="Create"
+                                   class="btn btn-warning btn-sm">
+
+                                    <i class="fa-solid fa-pen"></i>
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <!-- Pagination -->
+
+            <nav class="mt-4">
+
+                <ul class="pagination justify-content-end">
+
+                    <li class="page-item">
+
+                        <a class="page-link">
+
+                            Previous
+
+                        </a>
+
+                    </li>
+
+                    <li class="page-item active">
+
+                        <a class="page-link">
+
+                            1
+
+                        </a>
+
+                    </li>
+
+                    <li class="page-item">
+
+                        <a class="page-link">
+
+                            2
+
+                        </a>
+
+                    </li>
+
+                    <li class="page-item">
+
+                        <a class="page-link">
+
+                            Next
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </div>
+
+</div>

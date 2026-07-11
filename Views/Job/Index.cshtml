@@ -1,0 +1,142 @@
+﻿@{
+    ViewData["Title"] = "Mechanic Jobs";
+    Layout = "~/Views/Shared/_DashboardLayout.cshtml";
+}
+
+<div class="container-fluid mt-4">
+
+    <h2 class="mb-4">Mechanic Job Dashboard</h2>
+
+    <div class="row">
+
+        <div class="col-md-3">
+            <div class="card bg-primary text-white shadow">
+                <div class="card-body text-center">
+                    <h5>Total Jobs</h5>
+                    <h2>25</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card bg-warning text-dark shadow">
+                <div class="card-body text-center">
+                    <h5>Pending</h5>
+                    <h2>10</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card bg-info text-white shadow">
+                <div class="card-body text-center">
+                    <h5>In Progress</h5>
+                    <h2>8</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card bg-success text-white shadow">
+                <div class="card-body text-center">
+                    <h5>Completed</h5>
+                    <h2>7</h2>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="card mt-4 shadow">
+
+        <div class="card-header bg-dark text-white">
+            Today's Jobs
+        </div>
+
+        <div class="card-body">
+
+            <table class="table table-hover table-bordered">
+
+                <thead class="table-dark">
+
+                    <tr>
+
+                        <th>Job ID</th>
+                        <th>Customer</th>
+                        <th>Vehicle</th>
+                        <th>Service</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th width="220">Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>JOB001</td>
+                        <td>Arav Jani</td>
+                        <td>GJ03AB1234</td>
+                        <td>Oil Change</td>
+                        <td>10-07-2026</td>
+
+                        <td>
+                            <span class="badge bg-warning">
+                                Pending
+                            </span>
+                        </td>
+
+                        <td>
+
+                            <button class="btn btn-primary btn-sm">
+                                View
+                            </button>
+
+                            <button class="btn btn-success btn-sm">
+                                Start
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>JOB002</td>
+                        <td>Rahul Patel</td>
+                        <td>GJ01CD5678</td>
+                        <td>Brake Service</td>
+                        <td>10-07-2026</td>
+
+                        <td>
+                            <span class="badge bg-info">
+                                In Progress
+                            </span>
+                        </td>
+
+                        <td>
+
+                            <button class="btn btn-warning btn-sm">
+                                Update
+                            </button>
+
+                            <button class="btn btn-success btn-sm">
+                                Complete
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,232 @@
+﻿@{
+    ViewData["Title"] = "Cancel Appointment";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-lg-8">
+
+            <div class="card shadow-lg border-0 rounded-4">
+
+                <div class="card-header bg-danger text-white">
+
+                    <h3 class="fw-bold mb-0">
+
+                        <i class="fa-solid fa-calendar-xmark"></i>
+
+                        Cancel Appointment
+
+                    </h3>
+
+                </div>
+
+                <div class="card-body">
+
+                    <div class="text-center mb-4">
+
+                        <i class="fa-solid fa-triangle-exclamation text-danger"
+                           style="font-size:90px;"></i>
+
+                        <h2 class="mt-3 text-danger">
+
+                            Are You Sure?
+
+                        </h2>
+
+                        <p class="text-muted">
+
+                            You are about to cancel this appointment.
+
+                        </p>
+
+                    </div>
+
+                    <hr />
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+
+                            <label class="fw-bold">
+
+                                Appointment ID
+
+                            </label>
+
+                            <input class="form-control"
+                                   value="AP-1001"
+                                   readonly />
+
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+
+                            <label class="fw-bold">
+
+                                Customer Name
+
+                            </label>
+
+                            <input class="form-control"
+                                   value="Ayush Jani"
+                                   readonly />
+
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+
+                            <label class="fw-bold">
+
+                                Vehicle Number
+
+                            </label>
+
+                            <input class="form-control"
+                                   value="GJ11AB1234"
+                                   readonly />
+
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+
+                            <label class="fw-bold">
+
+                                Vehicle
+
+                            </label>
+
+                            <input class="form-control"
+                                   value="Honda City"
+                                   readonly />
+
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+
+                            <label class="fw-bold">
+
+                                Appointment Date
+
+                            </label>
+
+                            <input class="form-control"
+                                   value="15 July 2026"
+                                   readonly />
+
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+
+                            <label class="fw-bold">
+
+                                Appointment Time
+
+                            </label>
+
+                            <input class="form-control"
+                                   value="10:30 AM"
+                                   readonly />
+
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+
+                            <label class="fw-bold">
+
+                                Service Type
+
+                            </label>
+
+                            <input class="form-control"
+                                   value="General Service"
+                                   readonly />
+
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+
+                            <label class="fw-bold">
+
+                                Mechanic
+
+                            </label>
+
+                            <input class="form-control"
+                                   value="Rajesh Patel"
+                                   readonly />
+
+                        </div>
+
+                    </div>
+
+                    <div class="mt-4">
+
+                        <label class="fw-bold">
+
+                            Cancellation Reason
+
+                        </label>
+
+                        <textarea class="form-control"
+                                  rows="4"
+                                  placeholder="Enter cancellation reason..."></textarea>
+
+                    </div>
+
+                    <div class="alert alert-warning mt-4">
+
+                        <i class="fa-solid fa-circle-info"></i>
+
+                        Once the appointment is cancelled, it cannot be restored.
+
+                    </div>
+
+                    <div class="text-center mt-4">
+
+                        <form method="post">
+
+                            <button type="submit"
+                                    class="btn btn-danger btn-lg px-5">
+
+                                <i class="fa-solid fa-ban"></i>
+
+                                Confirm Cancel
+
+                            </button>
+
+                            <a asp-controller="Appointment"
+                               asp-action="Details"
+                               class="btn btn-warning btn-lg px-5 ms-2">
+
+                                <i class="fa-solid fa-eye"></i>
+
+                                View Details
+
+                            </a>
+
+                            <a asp-controller="Appointment"
+                               asp-action="Index"
+                               class="btn btn-secondary btn-lg px-5 ms-2">
+
+                                <i class="fa-solid fa-arrow-left"></i>
+
+                                Back
+
+                            </a>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,33 @@
+﻿@{
+    ViewData["Title"] = "Service Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-4">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-dark text-white">
+
+            <h3>Service Details</h3>
+
+        </div>
+
+        <div class="card-body">
+
+            <p><b>Service:</b> Engine Repair</p>
+            <p><b>Price:</b> ₹5000</p>
+            <p><b>Duration:</b> 3 Hours</p>
+            <p><b>Status:</b> Active</p>
+            <p><b>Description:</b> Full engine inspection and repair service</p>
+
+            <hr>
+
+            <a asp-action="Edit" class="btn btn-primary">Edit</a>
+            <a asp-action="Index" class="btn btn-secondary">Back</a>
+
+        </div>
+
+    </div>
+
+</div>
